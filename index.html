@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<title>Hazmat Training</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+<div class="topbar">
+
+<div>
+Level <span id="level">1</span>
+</div>
+
+<div>
+Level <span id="level">1</span>
+<br>
+<span id="title">Hazmat Novice</span>
+</div>
+
+<div>
+Score <span id="score">0</span>
+</div>
+
+<div>
+🔥 Streak <span id="streak">0</span>
+</div>
+
+</div>
+
+<div id="xpContainer">
+<div id="xpBar"></div>
+</div>
+
+<div id="xpInfo">
+<span id="xpText">0 / 100 XP</span>
+<br>
+<span id="masterText">Levels to Hazmat Master: 20</span>
+</div>
+
+<!-- TITLE PAGE -->
+
+<div id="titlePage">
+
+<h1>Hazmat Training</h1>
+
+<button onclick="openMenu()">Start Training</button>
+
+</div>
+
+<!-- MAIN MENU -->
+
+<div id="menu" class="hidden">
+
+<h2>Select Mode</h2>
+
+<button onclick="openPractice()">Practice Mode</button>
+<button onclick="startExam()">Exam Mode</button>
+<button onclick="startRandom()">Random Quiz</button>
+
+<button onclick="goHome()">Back</button>
+
+</div>
+
+<!-- PRACTICE -->
+
+<div id="practiceMenu" class="hidden">
+
+<h2>Select Category</h2>
+
+<button onclick="startCategory('HRCT')">HRCT Question Bank</button>
+<button onclick="openDetectors()">Detectors</button>
+<button onclick="openHM1()">HM1</button>
+<button onclick="startCategory('HM2')">HM2</button>
+
+<button onclick="openMenu()">Back</button>
+
+</div>
+
+<!-- DETECTORS -->
+
+<div id="detectorMenu" class="hidden">
+
+<h2>Detectors</h2>
+
+<button onclick="startCategory('LCD33')">LCD 3.3</button>
+<button onclick="startCategory('AP4C')">AP4C</button>
+<button onclick="startCategory('DRAEGER')">Draeger Tube</button>
+<button onclick="startCategory('G999')">Polytector G999</button>
+<button onclick="startCategory('INTENSIMETER')">Intensimeter</button>
+<button onclick="startCategory('FH40G')">FH40G</button>
+<button onclick="startCategory('ULTRARADIAC')">Ultra Radiac</button>
+<button onclick="startCategory('SAPHYDOSE')">Saphydose</button>
+
+<button onclick="openPractice()">Back</button>
+
+</div>
+
+<!-- HM1 -->
+
+<div id="hm1Menu" class="hidden">
+
+<h2>HM1</h2>
+
+<button onclick="startSubCategory('HM1','Mon')">Monitoring</button>
+<button onclick="startSubCategory('HM1','BLS')">BLS</button>
+
+<button onclick="openPractice()">Back</button>
+
+</div>
+
+<!-- QUIZ -->
+
+<div id="quizArea" class="hidden">
+
+<h3 id="progressText"></h3>
+
+<h2 id="questionText"></h2>
+
+<img id="questionImage" class="hidden">
+
+<div id="options"></div>
+
+<div id="explanation"></div>
+
+<button id="nextBtn" onclick="nextQuestion()" class="hidden">Next</button>
+
+<div id="navigator"></div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
